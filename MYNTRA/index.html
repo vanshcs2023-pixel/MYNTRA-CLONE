@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myntra clone</title>
+    <link rel="stylesheet" href="myntra.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <div class="logo-container">
+        <a href="#"><img class="myntra-logo" src="myntra_logo.webp" alt="Myntra logo"></a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <div class="nav-bar">
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Kids</a>
+        <a href="#">Home & Living</a>
+        <a href="#">Beauty & Studio <sup>New</sup></a>
+      </div>
+      <div class="search-bar">
+        <span class="material-symbols-outlined search-icon">search</span>
+        <input class="search-input" type=" text" placeholder="Search For Products,Trends And More">
+      </div>
+     <div class="action-bar">
+        <div class="action-container">
+           <span class="material-symbols-outlined">person</span>
+            <span class="action-name">Profile</span>
+        </div>
+        <div class="action-container">
+           <span class="material-symbols-outlined">favorite</span>
+            <span class="action-name">Wishlist</span>
+     </div>
+        <div class="action-container">
+           <span class="material-symbols-outlined">shopping_cart</span>
+            <span class="action-name">Bag</span>
+        </div>
+      </div>
+     </header>
+    <main>
+        <div class="banner-container">
+          <img class="banner-img" src="banner.jpg" alt="main banner">
+        </div>
+        <div class="category-heading">medal worthy brands to bag</div>
+        <div class="category-items">
+          <a href=""><img src="1.jpg" alt=""></a>
+          <a href=""><img src="3.jpg" alt=""></a>
+          <a href=""><img src="4.jpg" alt=""></a>
+          <a href=""><img src="5.jpg" alt=""></a>
+          <a href=""><img src="6.jpg" alt=""></a>
+          <a href=""><img src="7.jpg" alt=""></a>
+          <a href=""><img src="8.jpg" alt=""></a>
+        </div>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="#">Men</a>   
+          <a href ="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+          <a href="#">Beauty</a>
+         <a href="#">Gift Card</a>
+         <a href="#">Myntra Insider</a>
+        </div>
+        <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="#">Men</a>   
+          <a href ="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+          <a href="#">Beauty</a>
+         <a href="#">Gift Card</a>
+         <a href="#">Myntra Insider</a>
+        </div>
+        <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="#">Men</a>   
+          <a href ="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+          <a href="#">Beauty</a>
+         <a href="#">Gift Card</a>
+         <a href="#">Myntra Insider</a>
+        </div>
+        <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="#">Men</a>   
+          <a href ="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+          <a href="#">Beauty</a>
+         <a href="#">Gift Card</a>
+         <a href="#">Myntra Insider</a>
+        </div>
+         <div class="footer_column">
+          <h3>ONLINE SHOPPING</h3>
+          <a href="#">Men</a>   
+          <a href ="#">Women</a>
+          <a href="#">Kids</a>
+          <a href="#">Home & Living</a>
+          <a href="#">Beauty</a>
+         <a href="#">Gift Card</a>
+         <a href="#">Myntra Insider</a>
+        </div>
+          </div>
+          <hr>
+          <div class="copyright">© 2024 Myntra. All rights reserved.</div>
+     </footer>
+    <script>
+      (function(){
+        const navToggle = document.querySelector('.nav-toggle');
+        const navBar = document.querySelector('.nav-bar');
+        if (!navToggle || !navBar) return;
+        navToggle.addEventListener('click', function(){
+          const expanded = this.getAttribute('aria-expanded') === 'true';
+          this.setAttribute('aria-expanded', String(!expanded));
+          navBar.classList.toggle('open');
+        });
+      })();
+    </script>
+</body>
+</html>
